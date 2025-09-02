@@ -1,0 +1,6 @@
+[mpiexec@rdcn32] Error: Downstream from host rdcn33 exited abnormally
+[mpiexec@rdcn32] Trying to close other downstreams
+[mpiexec@rdcn32] HYD_sock_write (../../../../../src/pm/i_hydra/libhydra/sock/hydra_sock_intel.c:362): write error (Bad file descriptor)
+srun: error: rdcn33: task 1: Killed
+srun: Force Terminated StepId=21187.4
+[mpiexec@rdcn32] wait_proxies_to_terminate (../../../../../src/pm/i_hydra/mpiexec/intel/i_mpiexec.c:554): downstream from host rdcn32 exited with status 137
